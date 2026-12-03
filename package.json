@@ -34,7 +34,7 @@
     "@babel/core": "^7.18.5",
     "@babel/eslint-parser": "^7.18.2",
     "@babel/preset-env": "^7.18.2",
-    "@iobroker/testing": "^3.0.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/gulp": "^4.0.8",
     "chai": "^4.3.6",
     "chai-as-promised": "^7.1.1",
